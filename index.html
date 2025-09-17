@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html> <!-- Html indicates where all the code is with its /html representing end-->
+
+<head> <!-- Represents the tab icon on webpage and what it displays-->
+    <title> TITLE LINE </title>
+
+    <!-- Understanding META tags-->
+
+    <!-- Meta tags are used to write data about specific data, typically used in the header-->
+
+    <meta charset = "UTF-8"> <!-- Charset describes what sort of encoding you are using, UTF-8 is typically encouraged-->
+    <meta name ="description" content ="Practice of HTML with Notes"> <!-- name is to direct what the meta is targetting, in this case the webpage description; content is what it will state -->
+    <meta name = "keywords" content = " HTML, Practice"> <!-- Keywords is self explanatory-->
+    <meta name = "author" content = "Ben Taylor"> <!-- Author too-->
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0"> <!-- viewport is to adjust to represented screen size; this code is default for adjusting to mobile devices -->
+    <!-- <meta http-equiv="refresh" content = "300">  http-equiv is used to alter webpage functions such as automatic refresh in this case, content here is used for number of seconds-->
+    
+
+
+
+</head>
+
+<body> <!-- Represents everything on the webpage-->
+    <!--Headers Go from h1-h6 varying in size-->
+    <h1>HEADER 1</h1>
+    <hr> <!-- similar to br except adds a line across webpage-->
+    <br> <!---br is a line break doesnt require closing element -->
+    <!--P is for paragraph tags-->
+    <p>This is the introduction to the tracker and how it will help in fitness</p>
+
+    <!--Below is going to be the practice of hyperlinks i.e clicking leads to link-->
+    <a href="https://www.youtube.com/watch?v=HD13eq_Pmp8" target="_blank" title="This Takes you to learn HTML">
+        Learn Html
+    </a>
+    <br>
+    <!-- <a> is used to create a hyperlink-->
+    <!-- Href takes you straight to link on current page-->
+    <!-- Target=_blank leads to a different tab/window-->
+    <!-- Target=_self is default href-->
+    <!-- Title creates a pop up box displaying what hyperlink does-->
+    <!-- Similarly when doing a different file on that file put ! [tab] for format-->
+    <!-- Thus after doing so href can link to your file in same folder-->
+    <!-- You can also send emails in href via starting with mailto:[email]-->
+
+    
+
+    <img src="/Website/files/fullworkout.jpg" height="550" alt="This is a picture of a full workout Routine" title=" Full workout routine">
+    <!-- src is the source for the picture, height = size up-down, width is opposite, both are scaled proportionally-->
+    <!-- alt is for screen readers that describe the picture, basically used for explaining the picture-->
+
+    <br>
+
+    <audio controls>
+        <source src="/Website/files/brave.mp3">
+    </audio>
+    <!-- For audio: controls is a bollean value for true/false, can add autoplay, muted, loop values too, all are automatically false unless added-->
+
+    <br>
+
+    <video controls width="500">
+        <source src="/Website/files/Valorant 2025.07.01 - 22.33.21.05.DVR.mp4">
+    </video>
+    <!-- Video: same system as audio (Valorant is added for practice)-->
+
+    <!-- HTML text formatting Practice-->
+    <p> This is practice Text</p>
+    <p> This is <b>bold</b> Text</p> <!-- b is for bold-->
+    <p> This is <i>italic</i> Text</p> <!-- i is for italics-->
+    <p> This is <big>big</big> Text</p> <!-- big is for big text-->
+    <p> This is <small>small</small> Text</p> <!-- small is for small text-->
+    <p> This is <sub>subscript</sub> Text</p> <!-- sub is for subscript text (opposite of exponents)-->
+    <p> This is <sup>superscript</sup> Text</p> <!-- sup is for supersript (basically exponents)-->
+    <p> This is <ins>inserted</ins> Text</p> <!-- ins is for inserted text, or underlines-->
+    <p> This is <del>deleted</del> Text</p> <!-- del is for deleted text i.e marked through-->
+    <p> This is <mark>marked</mark> Text</p> <!-- mark is for highlighted-->
+
+    <!-- Lists Practice-->
+    <h4> Unordered List</h4> <!-- Uses Bullet Points to represent list-->
+    <ul> <!-- stands for unordered list-->
+        <li>Back Day</li> <!-- li is the list item-->
+        <li>Chest Day</li>
+        <li>Arm Day</li>
+        <li>Leg Day</li>
+    </ul>
+
+    <h4> Ordered List</h4> <!-- uses numbers to represent items in order-->
+    <ol type="A"> <!-- stands for Ordered List; type is used to change the order, basically change numbers to letters or roman numerals-->
+        <li> Back day</li>
+        <li>Chest Day</li>
+        <li>Arm Day</li>
+        <li>Leg Day</li>
+    </ol>
+
+    <h4> Description List</h4>
+    <dl> <!-- stands for description list-->
+        <dt>Back Day</dt> <!-- dt is used for the term in the list-->
+        <dd> Used to describe what day of the week it is</dd> <!-- dd is used to describe the term used, like a subpoint-->
+    </dl>
+
+    <hr>
+    <!-- How to do Tables!-->
+    <table bgcolor="black" width ="700"> <!-- bgcolor is the background color element (CSS will improve upon it); width is size # of pixels of table so whatever header is all together --> 
+        <tr bgcolor = "grey"> <!-- tr is for the table row-->
+            <th width ="100">Sunday</th> <!-- th is for the table header for the table -->
+            <th width ="100">Monday</th>
+            <th width ="100">Tuesday</th>
+            <th width ="100">Wednesday</th>
+            <th width ="100">Thursday</th>
+            <th width ="100">Friday</th>
+            <th width ="100">Saturday</th>
+        </tr>
+        <tr bgcolor = "lightgrey" align = "center"> <!-- align is as it states it just aligns where the text is for the element-->
+            <td>Rest Day</td> <!-- td is for the data in the table, so the numbers etc. both th and td go in order-->
+            <td>Pull Day</td>
+            <td>Push Day</td>
+            <td>Leg Day</td>
+            <td>Core Day</td>
+            <td>Arm Day</td>
+            <td>Cardio Day</td>
+        </tr>
+    </table> 
+
+    <!-- How to do Colors -->
+    <!-- Can be used anywhere not just in paragraph <> -->
+    <p style="color: red"> Hello </p> <!-- style basically expresses that you are adjusting the targeted <> -->
+    <!-- many different styles as shown below -->
+    <p style="background-color: blue;"> Hello </p>
+    <p style="color:rgb(5, 240, 232)"> Hello </p> <!-- RGB requires 3 sets of numbers: red, yellow, and blue atributes, like taking a dropper on a color for that specific info-->
+    <!-- RGB does not mean neon, it means you want a specific shade-->
+    <p style="color: #28f005"> Hello </p> <!-- It can also use the hashtag to get exact color specification using its hexa-->
+    <p style="background-color: peru; color: red"> This is a learning experience. </p> <!-- to combine two style changes, it requires a semi colon-->
+    <!-- CSS will improve on color functions-->
+
+    <!-- Span and Div tags-->
+    <!-- Span is for editing a portion of a section -->
+    <!-- Div is for defining a division of the docs -->
+
+    <!-- to get lorem (i.e random sentences/words) type lorem and hit [tab]-->
+    <p>Lorem ipsum, dolor sit amet consectetur <span style = "color:red">adipisicing elit. Rerum dicta atque dolor ad voluptas</span> et nostrum 
+    repellat exercitationem, harum rem quod, quisquam necessitatibus odit obcaecati architecto, alias laboriosam dolores optio.</p>
+    <div style = "background-color: pink;">
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione voluptates asperiores architecto eum quas 
+    iure aspernatur obcaecati necessitatibus veritatis totam modi, eaque, reprehenderit magnam, voluptate assumenda ut nesciunt autem quibusdam.</p>
+    
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione voluptates asperiores architecto eum quas 
+    iure aspernatur obcaecati necessitatibus veritatis totam modi, eaque, reprehenderit magnam, voluptate assumenda ut nesciunt autem quibusdam.</p>
+    </div> <!-- takes the attribute from the div change and applies to everything between the starting div section and the /div-->
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione voluptates asperiores architecto eum quas 
+    iure aspernatur obcaecati necessitatibus veritatis totam modi, eaque, reprehenderit magnam, voluptate assumenda ut nesciunt autem quibusdam.</p>
+
+    
+    <!-- Understanding iframes-->
+    <!-- iframes are used to take content from another source into the HTML doc. like for ads and hacking-->
+
+    <iframe style="border:0" src="https://www.bing.com/" width="750" height="200"></iframe> <!-- This code embeds bing into the webpage, making it a fully usable function-->
+    <br>
+
+    <!-- Understanding Buttons-->
+    <a href= "https://www.bing.com/" >
+        <button style="background-color:black; color:#28f005;border-radius: 5px;">Click Me</button><!-- Button is a command in itself, href is to create the hyperlink for it; while border radius is for smooth corners whatever is written between button tags is the wording on button -->
+    </a>
+
+    <br>
+
+    <!-- simple Java application with buttons-->
+    <button onclick="dosomething()" style="background-color:black; color:#28f005;border-radius: 5px;">Click Me</button>
+        <p id="test"> <!-- displays hello for testing-->
+            Hello
+        </p>
+        <!-- Script is used to transfer to java coding and then used for creating a function retrieval for display in this case-->
+        <script> 
+            function dosomething(){
+                document.getElementById("test").innerHTML = "Goodbye";
+            }
+        </script>
+
+    <br>
+
+    <!-- Understanding Forms-->
+
+    <form action="action_page.php" method="post"> <!-- Form as in survey etc, fill in the blank, select all that apply. Action is used as where data is sent to. Method is basically used for addresses, use get only for navigation use ITS NOT SECURE. use POST with server setup-->
+        <div>
+            <label for="fname">First Name:</label> <!-- for element is to direct to id (a memory usage identity) and label is used before the input, basically Explaining text input box-->
+            <input type="text" id="fname" name="fname" placeholder="Type Here"> <!-- type is for the thing you are requesting, id is used as a recollection piece/memory device, name is used to name the input as an file etc, and placeholder is for text already displayed.-->
+        </div>
+        <br>
+        <div>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Type Here" required> <!-- Required is self explanatory, just makes it a required input-->
+        </div>
+        <br>
+        <div>
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass" placeholder="Type Here" maxlength="12" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Type Here" required>
+        </div>
+        <br>
+        <div>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Type Here" required> <!-- Type tel displays, a 111-111-1111 template-->
+        </div>
+        <div>
+            <label for="bdate">Birthday:</label>
+            <input type="date" id="bdate" name="bdate" required> <!-- Type date displays, a m/d/y template-->
+        </div>
+        <br>
+        <div>
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min ="0" max ="99" default="0"> <!-- type number adds arrows for numbers and input-->
+        </div>
+        <br>
+        <!-- Bubble options-->
+        <div>
+            <Label for="title">Title:</Label>
+            
+            <label for="Mr.">Mr.</label>
+            <input type="Radio" id="Mr." name ="title">
+            <label for="Mrs.">Mrs.</label>
+            <input type="Radio" id="Mrs." name ="title">
+            <label for="PhD.">PhD.</label>
+            <input type="Radio" id="PhD." name ="title">
+        </div>
+        
+        <br>
+
+        <!-- Drop Down options-->
+        <div>
+            
+            <label for="payment">Payment:</label>
+            <select id="payment" name="payment">
+                <option value="visa">visa</option>
+                <option value="mastercard">mastercard</option>
+                <option value="giftcard">giftcard</option>
+            </select>
+        </div>
+        <br>
+        <!-- Check Box-->
+        
+        <div>
+            <label for="subscribe">Subscribe for Promotions:</label>
+            <input type="checkbox" id="subscribe" name="subscribe">
+        </div>
+
+        <div>
+            <input type="reset"> <!-- resets all the elements in the form -->
+        </div>
+        <div>
+            <input type="submit"> <!-- submits the data inputted to the designated area-->
+        </div>
+        
+        <!-- Spans: Similar to customization (bold, etc), used primarily for altering colors in CSS -->
+
+        <p> Land A job with <span> ASAP Frontend</span></p>
+       
+        
+    </form>
+
+</body>
+
+</html>
